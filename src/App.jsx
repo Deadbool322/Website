@@ -95,14 +95,28 @@ function App() {
           <summary className="report-btn">
             A2: Concrete Architecture
           </summary>
-          <div className="report-links">
-            <a href="A2_REPORT_LINK" target="_blank" rel="noopener noreferrer">
-              Report
+            <div className="report-links">
+          <a
+            href={`${import.meta.env.BASE_URL}CISC_322_A2.pdf`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Report
             </a>
-            <a href="A2_SLIDES_LINK" target="_blank" rel="noopener noreferrer">
-              Slides
-            </a>
-            <a href="A2_VIDEO_LINK" target="_blank" rel="noopener noreferrer">
+
+             <a
+                href={`${import.meta.env.BASE_URL}CISC_322_A2_Slides.pdf`}
+                target="_blank"
+                rel="noopener noreferrer"
+                >
+                  Slides
+                </a>
+
+            <a
+              href="https://www.youtube.com/watch?v=D_sO5CCuStM"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Video
             </a>
           </div>
