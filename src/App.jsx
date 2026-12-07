@@ -127,17 +127,39 @@ function App() {
             A3: Architectural Enhancement
           </summary>
           <div className="report-links">
-            <a href="A3_REPORT_LINK" target="_blank" rel="noopener noreferrer">
-              Report
-            </a>
-            <a href="A3_SLIDES_LINK" target="_blank" rel="noopener noreferrer">
-              Slides
-            </a>
-            <a href="A3_VIDEO_LINK" target="_blank" rel="noopener noreferrer">
-              Video
-            </a>
-          </div>
-        </details>
+    
+<details className="report-group">
+  <summary className="report-btn">
+    A3: Architectural Enhancement
+  </summary>
+
+  <div className="report-links">
+    <a
+      href={`${import.meta.env.BASE_URL}CISC_322_A3(1).pdf`}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Report
+    </a>
+
+    <a
+      href={`${import.meta.env.BASE_URL}DeadBool%20A3%20(1).pdf`}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Slides
+    </a>
+
+    <a
+      href="https://youtu.be/fh22HVhKMb8?si=pomDyTiawifxJa1G"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Video
+    </a>
+  </div>
+</details>
+
 
       </div>
     </section>
