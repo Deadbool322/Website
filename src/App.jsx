@@ -56,7 +56,7 @@ function App() {
       </p>
     </div>
 
- 
+    
 {/* PROJECT REPORTS */}
 <section className="reports">
   <h2>Project Reports</h2>
@@ -110,7 +110,7 @@ function App() {
         </a>
 
         <a
-          href={`${import.meta.env.BASE_URL}Deadbool%20A2.pdf`}
+          href={`${import.meta.env.BASE_URL}CISC_322_A2_Slides.pdf`}
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -161,6 +161,7 @@ function App() {
 
   </div>
 </section>
+
 
     {/* GROUP MEMBERS */}
     <div id="social">
