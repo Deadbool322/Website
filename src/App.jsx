@@ -56,113 +56,111 @@ function App() {
       </p>
     </div>
 
-    {/* PROJECT REPORTS */}
-    <section className="reports">
-      <h2>Project Reports</h2>
+ 
+{/* PROJECT REPORTS */}
+<section className="reports">
+  <h2>Project Reports</h2>
 
-      <div className="report-buttons">
+  <div className="report-buttons">
 
-        <details className="report-group">
-          <summary className="report-btn">
-            A1: Conceptual Architecture
-          </summary>
-          <div className="report-links">
-            <a
-              href={`${import.meta.env.BASE_URL}CISC_322_A1.pdf`}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Report
-            </a>
-            <a
-              href="https://docs.google.com/presentation/d/1UH_uFSC2WF7We6Qjl-Lno7vedcVnZDtfgTR-HsPwVgs/edit?usp=sharing"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Slides
-            </a>
-            <a
-              href="https://www.youtube.com/watch?v=OjZ6GRgYZac"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Video
-            </a>
-          </div>
-        </details>
+    <details className="report-group">
+      <summary className="report-btn">
+        A1: Conceptual Architecture
+      </summary>
 
-        <details className="report-group">
-          <summary className="report-btn">
-            A2: Concrete Architecture
-          </summary>
-            <div className="report-links">
-          <a
-            href={`${import.meta.env.BASE_URL}CISC_322_A2.pdf`}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Report
-            </a>
+      <div className="report-links">
+        <a
+          href={`${import.meta.env.BASE_URL}CISC_322_A1.pdf`}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Report
+        </a>
 
-             <a
-                href={`${import.meta.env.BASE_URL}CISC_322_A2_Slides.pdf`}
-                target="_blank"
-                rel="noopener noreferrer"
-                >
-                  Slides
-                </a>
+        <a
+          href="https://docs.google.com/presentation/d/1UH_uFSC2WF7We6Qjl-Lno7vedcVnZDtfgTR-HsPwVgs/edit?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Slides
+        </a>
 
-            <a
-              href="https://www.youtube.com/watch?v=D_sO5CCuStM"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Video
-            </a>
-          </div>
-        </details>
-
-        <details className="report-group">
-          <summary className="report-btn">
-            A3: Architectural Enhancement
-          </summary>
-          <div className="report-links">
-    
-<details className="report-group">
-  <summary className="report-btn">
-    A3: Architectural Enhancement
-  </summary>
-
-  <div className="report-links">
-    <a
-      href={`${import.meta.env.BASE_URL}CISC_322_A3(1).pdf`}
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Report
-    </a>
-
-    <a
-      href={`${import.meta.env.BASE_URL}DeadBool%20A3%20(1).pdf`}
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Slides
-    </a>
-
-    <a
-      href="https://youtu.be/fh22HVhKMb8?si=pomDyTiawifxJa1G"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Video
-    </a>
-  </div>
-</details>
-
-
+        <a
+          href="https://www.youtube.com/watch?v=OjZ6GRgYZac"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Video
+        </a>
       </div>
-    </section>
+    </details>
+
+    <details className="report-group">
+      <summary className="report-btn">
+        A2: Concrete Architecture
+      </summary>
+
+      <div className="report-links">
+        <a
+          href={`${import.meta.env.BASE_URL}CISC_322_A2.pdf`}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Report
+        </a>
+
+        <a
+          href={`${import.meta.env.BASE_URL}Deadbool%20A2.pdf`}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Slides
+        </a>
+
+        <a
+          href="https://www.youtube.com/watch?v=D_sO5CCuStM"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Video
+        </a>
+      </div>
+    </details>
+
+    <details className="report-group">
+      <summary className="report-btn">
+        A3: Architectural Enhancement
+      </summary>
+
+      <div className="report-links">
+        <a
+          href={`${import.meta.env.BASE_URL}CISC_322_A3.pdf`}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Report
+        </a>
+
+        <a
+          href={`${import.meta.env.BASE_URL}DeadBool%20A3%20.pdf`}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Slides
+        </a>
+
+        <a
+          href="https://youtu.be/fh22HVhKMb8?si=pomDyTiawifxJa1G"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Video
+        </a>
+      </div>
+    </details>
+
+  </div>
+</section>
 
     {/* GROUP MEMBERS */}
     <div id="social">
